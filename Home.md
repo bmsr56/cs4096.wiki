@@ -2,5 +2,6 @@
 This wiki will be a centralized point for documentation of the Automatic Alcohol product.
 
 ## Pi Documentation
-
-`code`
+Modules used
+* pyfcm
+* pyrebase
