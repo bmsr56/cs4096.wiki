@@ -3,5 +3,6 @@ This wiki will be a centralized point for documentation of the Automatic Alcohol
 
 ## Pi Documentation
 Modules used
-* pyfcm
-* pyrebase
+* pyfcm https://github.com/olucurious/pyfcm
+* pyrebase https://github.com/thisbejim/Pyrebase
+* requests (standard)
